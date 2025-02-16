@@ -8,7 +8,7 @@ Welcome to the yang-plus-backend wiki!
 * OpenAPI: Swagger
 * Validation: ValidationPipe
 
-##제작 과정
+### 제작 과정
 1. DB 설계
 2. 프로젝트 환경 구성(초기 설정)
 3. 와이어프레임 제작
