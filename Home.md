@@ -10,6 +10,7 @@ Welcome to the yang-plus-backend wiki!
 
 ### 제작 과정
 1. DB 설계
+
 ![image](https://github.com/user-attachments/assets/ca9d2c19-29d7-46b5-9bc8-fd8a62500604)
 
 2. 프로젝트 환경 구성(초기 설정)
